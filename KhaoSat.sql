@@ -102,7 +102,7 @@ SELECT full_name, email FROM Members
 WHERE full_name like '%n%';
 
 -- Hiển thị danh sách các lớp học gồm class_id, class_name, schedule_time, sắp xếp theo schedule_time tăng dần.
-SELECT class_id, class_name, schedule_time
+SELECT class_id, class_name, schedule_time FROM Classes
 ORDER BY schedule_time;
 
 -- Lấy ra 3 lớp học có học phí (fee) thấp nhất.
